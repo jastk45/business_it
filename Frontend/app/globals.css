@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  /* Colores pastel suaves */
+  --background: #fef7f0; /* Melocotón muy suave */
+  --foreground: #2d3748; /* Gris oscuro suave */
+  
+  /* Alternativas de colores pastel */
+  --pastel-lavender: #f3f0ff; /* Lavanda suave */
+  --pastel-mint: #f0fdf4; /* Menta suave */
+  --pastel-rose: #fdf2f8; /* Rosa suave */
+  --pastel-sky: #f0f9ff; /* Cielo suave */
+  --pastel-peach: #fef7f0; /* Melocotón suave */
+  --pastel-cream: #fefce8; /* Crema suave */
+  --pastel-blush: #fef7f7; /* Rubor suave */
+  
+  /* Colores complementarios */
+  --accent-soft: #e2e8f0; /* Gris muy suave */
+  --border-light: #f1f5f9; /* Borde suave */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Versión oscura con toques pastel */
+    --background: #1a1a1a;
+    --foreground: #f0f0f0;
+    
+    /* Pastel oscuro */
+    --pastel-lavender: #2d2a3a;
+    --pastel-mint: #1f2d23;
+    --pastel-rose: #2d1f26;
+    --pastel-sky: #1f2937;
+    --pastel-peach: #2d261f;
+    --pastel-cream: #2d2a1f;
+    --pastel-blush: #2d1f1f;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+/* Clases de utilidad para diferentes fondos pastel */
+.bg-pastel-lavender {
+  background-color: var(--pastel-lavender);
+}
+
+.bg-pastel-mint {
+  background-color: var(--pastel-mint);
+}
+
+.bg-pastel-rose {
+  background-color: var(--pastel-rose);
+}
+
+.bg-pastel-sky {
+  background-color: var(--pastel-sky);
+}
+
+.bg-pastel-peach {
+  background-color: var(--pastel-peach);
+}
+
+.bg-pastel-cream {
+  background-color: var(--pastel-cream);
+}
+
+.bg-pastel-blush {
+  background-color: var(--pastel-blush);
+}
+
+/* Ejemplo de gradiente pastel suave */
+.bg-gradient-pastel {
+  background: linear-gradient(135deg, 
+    var(--pastel-lavender) 0%, 
+    var(--pastel-rose) 50%, 
+    var(--pastel-sky) 100%);
+}

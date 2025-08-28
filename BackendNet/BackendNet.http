@@ -1,0 +1,88 @@
+@BackendNet_HostAddress = http://localhost:5215
+
+GET {{BackendNet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# Client CRUD Operations
+
+# Get all clients
+GET {{BackendNet_HostAddress}}/api/clients
+Accept: application/json
+
+###
+
+# Get client by ID
+GET {{BackendNet_HostAddress}}/api/clients/1
+Accept: application/json
+
+###
+
+# Create a new client
+POST {{BackendNet_HostAddress}}/api/clients
+Content-Type: application/json
+
+{
+  "clientName": "John Doe",
+  "email": "john.doe@example.com"
+}
+
+###
+
+# Update a client
+PUT {{BackendNet_HostAddress}}/api/clients/1
+Content-Type: application/json
+
+{
+  "clientName": "John Doe Updated",
+  "email": "john.doe.updated@example.com"
+}
+
+###
+
+# Delete a client
+DELETE {{BackendNet_HostAddress}}/api/clients/1
+
+###
+
+# Service CRUD Operations
+
+# Get all services
+GET {{BackendNet_HostAddress}}/api/services
+Accept: application/json
+
+###
+
+# Get service by ID
+GET {{BackendNet_HostAddress}}/api/services/1
+Accept: application/json
+
+###
+
+# Create a new service
+POST {{BackendNet_HostAddress}}/api/services
+Content-Type: application/json
+
+{
+  "serviceName": "Web Development",
+  "description": "Full-stack web development services"
+}
+
+###
+
+# Update a service
+PUT {{BackendNet_HostAddress}}/api/services/1
+Content-Type: application/json
+
+{
+  "serviceName": "Web Development Pro",
+  "description": "Professional full-stack web development services"
+}
+
+###
+
+# Delete a service
+DELETE {{BackendNet_HostAddress}}/api/services/1
+
+###
